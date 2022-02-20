@@ -2,7 +2,7 @@ The development environment for this code is available as a Docker container. Br
 
 ## Docker setup
 
-- Install Docker.
+- Install Docker (e.g. on Ubuntu: `sudo apt install docker.io`.
 - [Login to the GitHub package repository using your GitHub credentials.](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)
 
 ## Using the remote development plug-in for Virtual studio code.
