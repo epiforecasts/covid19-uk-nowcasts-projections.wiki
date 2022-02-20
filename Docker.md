@@ -33,7 +33,7 @@ To mount a folder (e.g., a local clone of the `covid19-uk-nowcasts-projections` 
 ``` bash
 export WORKSPACE=source=$(realpath ~)/covid19-uk-nowcasts-projections,target=/workspaces/covid19-uk-nowcasts-projections,type=bind,consistency=cached
 ```
-(assuming the local lone is in `~/covid19-uk-nowcasts-projections, otherwise adjust the path above) and then
+(assuming the local lone is in `~/covid19-uk-nowcasts-projections`, otherwise adjust the path given above accordingly) and then
 
 ``` bash
 docker run -d --mount ${WORKSPACE} --name covid19-uk-nowcasts-projections covid19-uk-nowcasts-projections tail -f /dev/null
